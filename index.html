@@ -1,73 +1,110 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Oil & Gas ML Systems - Portfolio</title>
+    <title>Oil & Gas AI/ML Systems - Portfolio</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; }
         .header { background: linear-gradient(135deg, #1e293b, #334155); padding: 40px 32px; text-align: center; border-bottom: 3px solid #f59e0b; }
         .header h1 { font-size: 36px; color: #f59e0b; margin-bottom: 8px; }
         .header p { color: #94a3b8; font-size: 16px; }
-        .header .stats { display: flex; justify-content: center; gap: 40px; margin-top: 20px; }
+        .header .stats { display: flex; justify-content: center; gap: 40px; margin-top: 20px; flex-wrap: wrap; }
         .header .stat { text-align: center; }
         .header .stat .num { font-size: 32px; font-weight: 700; color: #f59e0b; }
         .header .stat .label { font-size: 13px; color: #94a3b8; }
         .container { max-width: 1400px; margin: 0 auto; padding: 32px; }
         .section-title { font-size: 20px; color: #f59e0b; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid #334155; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 20px; margin-bottom: 40px; }
         .card { background: #1e293b; border-radius: 12px; padding: 24px; border: 1px solid #334155; transition: transform 0.2s, border-color 0.2s; cursor: pointer; text-decoration: none; color: inherit; display: block; }
         .card:hover { transform: translateY(-4px); border-color: #f59e0b; }
         .card .port { display: inline-block; background: #f59e0b; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
         .card h3 { color: #e2e8f0; font-size: 18px; margin-bottom: 8px; }
         .card p { color: #94a3b8; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
-        .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+        .card .tags { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
         .card .tag { background: #0f172a; color: #94a3b8; padding: 3px 8px; border-radius: 4px; font-size: 11px; border: 1px solid #475569; }
+        .card .tech { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; }
+        .card .tech-tag { background: #1e3a5f; color: #60a5fa; padding: 3px 8px; border-radius: 4px; font-size: 11px; border: 1px solid #3b82f6; }
         .card .github { color: #60a5fa; font-size: 13px; margin-top: 10px; }
-        .footer { text-align: center; padding: 24px; color: #64748b; font-size: 13px; border-top: 1px solid #1e293b; }
+        .footer { text-align: center; padding: 24px; color: #64748b; font-size: 13px; border-top: 1px solid #1e293b; margin-top: 40px; }
+        .tech-summary { background: #1e293b; border-radius: 12px; padding: 24px; border: 1px solid #334155; margin-bottom: 40px; }
+        .tech-summary h2 { color: #f59e0b; font-size: 18px; margin-bottom: 16px; }
+        .tech-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+        .tech-item { background: #0f172a; padding: 12px; border-radius: 8px; border: 1px solid #475569; }
+        .tech-item .name { color: #e2e8f0; font-size: 14px; font-weight: 600; }
+        .tech-item .desc { color: #94a3b8; font-size: 12px; margin-top: 4px; }
     </style>
 </head>
 <body>
     <div class="header">
         <h1>Oil & Gas AI/ML Systems</h1>
-        <p>Machine Learning & Artificial Intelligence systems for the petroleum industry</p>
+        <p>19 ML/AI systems with different technology stacks for the petroleum industry</p>
         <div class="stats">
-            <div class="stat"><div class="num">20</div><div class="label">Projects</div></div>
-            <div class="stat"><div class="num">35+</div><div class="label">ML/AI Models</div></div>
-            <div class="stat"><div class="num">20</div><div class="label">Dashboards</div></div>
-            <div class="stat"><div class="num">20</div><div class="label">REST APIs</div></div>
+            <div class="stat"><div class="num">19</div><div class="label">Projects</div></div>
+            <div class="stat"><div class="num">30+</div><div class="label">ML/DL Models</div></div>
+            <div class="stat"><div class="num">15+</div><div class="label">Frameworks</div></div>
+            <div class="stat"><div class="num">19</div><div class="label">REST APIs</div></div>
+            <div class="stat"><div class="num">133+</div><div class="label">Tests</div></div>
         </div>
     </div>
     <div class="container">
+        <div class="tech-summary">
+            <h2>Technology Stack Diversity</h2>
+            <div class="tech-grid">
+                <div class="tech-item"><div class="name">scikit-learn</div><div class="desc">Classical ML</div></div>
+                <div class="tech-item"><div class="name">Prophet + ARIMA</div><div class="desc">Time Series</div></div>
+                <div class="tech-item"><div class="name">XGBoost</div><div class="desc">Gradient Boosting</div></div>
+                <div class="tech-item"><div class="name">LightGBM + Optuna</div><div class="desc">Fast ML + HPO</div></div>
+                <div class="tech-item"><div class="name">PyOD</div><div class="desc">Anomaly Detection</div></div>
+                <div class="tech-item"><div class="name">GPyTorch</div><div class="desc">Gaussian Process</div></div>
+                <div class="tech-item"><div class="name">CatBoost + pymoo</div><div class="desc">Multi-Objective</div></div>
+                <div class="tech-item"><div class="name">TensorFlow/Keras</div><div class="desc">Deep Learning</div></div>
+                <div class="tech-item"><div class="name">PyMC3</div><div class="desc">Bayesian ML</div></div>
+                <div class="tech-item"><div class="name">scikit-survival</div><div class="desc">Survival Analysis</div></div>
+                <div class="tech-item"><div class="name">Dask + Polars</div><div class="desc">Big Data</div></div>
+                <div class="tech-item"><div class="name">scipy + lmfit</div><div class="desc">Curve Fitting</div></div>
+                <div class="tech-item"><div class="name">PyTorch CNN</div><div class="desc">Computer Vision</div></div>
+                <div class="tech-item"><div class="name">OR-Tools</div><div class="desc">Optimization</div></div>
+                <div class="tech-item"><div class="name">LangChain + FAISS</div><div class="desc">RAG / LLM</div></div>
+                <div class="tech-item"><div class="name">YOLOv8 + OpenCV</div><div class="desc">Object Detection</div></div>
+                <div class="tech-item"><div class="name">spaCy + NLTK</div><div class="desc">NLP</div></div>
+                <div class="tech-item"><div class="name">Stable Baselines3</div><div class="desc">Reinforcement Learning</div></div>
+            </div>
+        </div>
+
         <h2 class="section-title">Production & Wells</h2>
         <div class="grid">
             <a class="card" href="http://127.0.0.1:5001">
                 <span class="port">:5001</span>
                 <h3>Oil & Gas ML</h3>
-                <p>Evaluation of crude oil with classification, regression & quality prediction.</p>
-                <div class="tags"><span class="tag">Classification</span><span class="tag">Regression</span><span class="tag">Quality</span></div>
+                <p>Crude oil evaluation with classification, regression & quality prediction.</p>
+                <div class="tech"><span class="tech-tag">scikit-learn</span><span class="tech-tag">pandas</span></div>
+                <div class="tags"><span class="tag">Classification</span><span class="tag">Regression</span></div>
                 <div class="github">github.com/kcabrera83/oil-gas-ml</div>
             </a>
             <a class="card" href="http://127.0.0.1:5002">
                 <span class="port">:5002</span>
                 <h3>Oil Well Forecast</h3>
-                <p>Well production forecasting with Arps decline analysis & anomaly detection.</p>
-                <div class="tags"><span class="tag">Forecasting</span><span class="tag">Decline Curves</span><span class="tag">Anomaly</span></div>
+                <p>Production forecasting with Prophet, ARIMA & Holt-Winters models.</p>
+                <div class="tech"><span class="tech-tag">Prophet</span><span class="tech-tag">pmdarima</span><span class="tech-tag">statsmodels</span></div>
+                <div class="tags"><span class="tag">Time Series</span><span class="tag">Forecasting</span></div>
                 <div class="github">github.com/kcabrera83/oil-well-forecast</div>
             </a>
             <a class="card" href="http://127.0.0.1:5003">
                 <span class="port">:5003</span>
                 <h3>Equipment Predictive Maintenance</h3>
-                <p>Predictive maintenance with failure prediction & remaining useful life estimation.</p>
-                <div class="tags"><span class="tag">Failure Prediction</span><span class="tag">RUL</span><span class="tag">Anomaly</span></div>
+                <p>Failure prediction with XGBoost, anomaly detection with PyOD & survival analysis.</p>
+                <div class="tech"><span class="tech-tag">XGBoost</span><span class="tech-tag">PyOD</span><span class="tech-tag">lifelines</span></div>
+                <div class="tags"><span class="tag">Failure Prediction</span><span class="tag">RUL</span></div>
                 <div class="github">github.com/kcabrera83/equipment-predictive-maintenance</div>
             </a>
             <a class="card" href="http://127.0.0.1:5004">
                 <span class="port">:5004</span>
                 <h3>Drilling Optimization</h3>
-                <p>Drilling parameter optimization: ROP, torque, vibration & critical parameters.</p>
-                <div class="tags"><span class="tag">ROP</span><span class="tag">Torque</span><span class="tag">Vibration</span></div>
+                <p>ROP prediction with LightGBM, hyperparameter tuning with Optuna & SHAP explanations.</p>
+                <div class="tech"><span class="tech-tag">LightGBM</span><span class="tech-tag">Optuna</span><span class="tech-tag">SHAP</span></div>
+                <div class="tags"><span class="tag">ROP</span><span class="tag">Optimization</span></div>
                 <div class="github">github.com/kcabrera83/drilling-optimization</div>
             </a>
         </div>
@@ -77,22 +114,25 @@
             <a class="card" href="http://127.0.0.1:5005">
                 <span class="port">:5005</span>
                 <h3>Pipeline Leak Detection</h3>
-                <p>Intelligent leak detection using pressure, flow & acoustic sensors.</p>
-                <div class="tags"><span class="tag">Leak Detection</span><span class="tag">Classification</span><span class="tag">Sensors</span></div>
+                <p>Anomaly detection with PyOD ensemble (IForest, KNN, HBOS) & Grubbs statistical test.</p>
+                <div class="tech"><span class="tech-tag">PyOD</span><span class="tech-tag">scipy.stats</span></div>
+                <div class="tags"><span class="tag">Anomaly Detection</span><span class="tag">Ensemble</span></div>
                 <div class="github">github.com/kcabrera83/pipeline-leak-detection</div>
             </a>
             <a class="card" href="http://127.0.0.1:5010">
                 <span class="port">:5010</span>
                 <h3>H2S Corrosion Prediction</h3>
-                <p>H2S corrosion prediction & remaining useful life estimation for pipelines.</p>
-                <div class="tags"><span class="tag">Corrosion</span><span class="tag">H2S</span><span class="tag">Life Estimation</span></div>
+                <p>Survival analysis with scikit-survival RSF & Weibull analysis with lifelines.</p>
+                <div class="tech"><span class="tech-tag">scikit-survival</span><span class="tech-tag">lifelines</span></div>
+                <div class="tags"><span class="tag">Survival Analysis</span><span class="tag">Weibull</span></div>
                 <div class="github">github.com/kcabrera83/h2s-corrosion-prediction</div>
             </a>
             <a class="card" href="http://127.0.0.1:5009">
                 <span class="port">:5009</span>
                 <h3>Chemical Treatment Optimization</h3>
-                <p>Inhibitor dosage optimization for scale, corrosion & paraffin treatment.</p>
-                <div class="tags"><span class="tag">Dosage</span><span class="tag">Inhibitors</span><span class="tag">Effectiveness</span></div>
+                <p>Bayesian optimization with PyMC3 & hyperparameter tuning with Optuna.</p>
+                <div class="tech"><span class="tech-tag">PyMC3</span><span class="tech-tag">Optuna</span></div>
+                <div class="tags"><span class="tag">Bayesian ML</span><span class="tag">HPO</span></div>
                 <div class="github">github.com/kcabrera83/chemical-treatment-optimization</div>
             </a>
         </div>
@@ -102,22 +142,25 @@
             <a class="card" href="http://127.0.0.1:5006">
                 <span class="port">:5006</span>
                 <h3>Reservoir History Matching</h3>
-                <p>ML-assisted history matching & production forecasting for reservoirs.</p>
-                <div class="tags"><span class="tag">History Matching</span><span class="tag">Forecasting</span><span class="tag">Reservoir</span></div>
+                <p>Gaussian Process regression with GPyTorch for geostatistical history matching.</p>
+                <div class="tech"><span class="tech-tag">GPyTorch</span><span class="tech-tag">PyTorch</span></div>
+                <div class="tags"><span class="tag">Gaussian Process</span><span class="tag">Geostatistics</span></div>
                 <div class="github">github.com/kcabrera83/reservoir-history-matching</div>
             </a>
             <a class="card" href="http://127.0.0.1:5007">
                 <span class="port">:5007</span>
                 <h3>Artificial Lift Optimization</h3>
-                <p>ESP, rod pump & gas lift optimization with failure prediction.</p>
-                <div class="tags"><span class="tag">ESP</span><span class="tag">Rod Pump</span><span class="tag">Gas Lift</span></div>
+                <p>CatBoost for prediction & pymoo NSGA2 for multi-objective optimization.</p>
+                <div class="tech"><span class="tech-tag">CatBoost</span><span class="tech-tag">pymoo</span></div>
+                <div class="tags"><span class="tag">Multi-Objective</span><span class="tag">NSGA2</span></div>
                 <div class="github">github.com/kcabrera83/artificial-lift-optimization</div>
             </a>
             <a class="card" href="http://127.0.0.1:5014">
                 <span class="port">:5014</span>
                 <h3>Production Optimization</h3>
-                <p>Field-wide production optimization & well allocation using ML.</p>
-                <div class="tags"><span class="tag">Field Optimization</span><span class="tag">Allocation</span><span class="tag">Economics</span></div>
+                <p>Linear programming with OR-Tools & multi-objective optimization with pymoo.</p>
+                <div class="tech"><span class="tech-tag">OR-Tools</span><span class="tech-tag">pymoo</span></div>
+                <div class="tags"><span class="tag">LP/MIP</span><span class="tag">Allocation</span></div>
                 <div class="github">github.com/kcabrera83/production-optimization</div>
             </a>
         </div>
@@ -127,29 +170,33 @@
             <a class="card" href="http://127.0.0.1:5008">
                 <span class="port">:5008</span>
                 <h3>Well Log Classifier</h3>
-                <p>Automated well log interpretation: lithology classification & porosity estimation.</p>
-                <div class="tags"><span class="tag">Lithology</span><span class="tag">Porosity</span><span class="tag">Well Logs</span></div>
+                <p>Deep learning classification with TensorFlow/Keras neural networks.</p>
+                <div class="tech"><span class="tech-tag">TensorFlow</span><span class="tech-tag">Keras</span></div>
+                <div class="tags"><span class="tag">Deep Learning</span><span class="tag">Classification</span></div>
                 <div class="github">github.com/kcabrera83/well-log-classifier</div>
             </a>
             <a class="card" href="http://127.0.0.1:5012">
                 <span class="port">:5012</span>
                 <h3>Well Test Interpretation</h3>
-                <p>Pressure transient analysis: flow regimes, permeability & skin factor estimation.</p>
-                <div class="tags"><span class="tag">Pressure Transient</span><span class="tag">Permeability</span><span class="tag">Skin</span></div>
+                <p>Curve fitting with scipy.optimize, lmfit & uncertainty propagation.</p>
+                <div class="tech"><span class="tech-tag">scipy.optimize</span><span class="tech-tag">lmfit</span><span class="tech-tag">uncertainties</span></div>
+                <div class="tags"><span class="tag">Curve Fitting</span><span class="tag">Physics-Based</span></div>
                 <div class="github">github.com/kcabrera83/well-test-interpretation</div>
             </a>
             <a class="card" href="http://127.0.0.1:5013">
                 <span class="port">:5013</span>
                 <h3>Seismic Interpretation</h3>
-                <p>ML-assisted seismic interpretation: horizon tracking & facies classification.</p>
-                <div class="tags"><span class="tag">Horizon</span><span class="tag">Facies</span><span class="tag">Seismic</span></div>
+                <p>CNN-based seismic facies classification with PyTorch convolutional networks.</p>
+                <div class="tech"><span class="tech-tag">PyTorch</span><span class="tech-tag">CNN</span><span class="tech-tag">segyio</span></div>
+                <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Facies</span></div>
                 <div class="github">github.com/kcabrera83/seismic-interpretation</div>
             </a>
             <a class="card" href="http://127.0.0.1:5011">
                 <span class="port">:5011</span>
                 <h3>Flare Gas Recovery</h3>
-                <p>Flare gas recovery optimization & emission reduction.</p>
-                <div class="tags"><span class="tag">Recovery</span><span class="tag">Emissions</span><span class="tag">Economics</span></div>
+                <p>Big data processing with Dask parallel computing & Polars fast DataFrames.</p>
+                <div class="tech"><span class="tech-tag">Dask</span><span class="tech-tag">Polars</span></div>
+                <div class="tags"><span class="tag">Big Data</span><span class="tag">Parallel</span></div>
                 <div class="github">github.com/kcabrera83/flare-gas-recovery</div>
             </a>
         </div>
@@ -159,36 +206,41 @@
             <a class="card" href="http://127.0.0.1:5015">
                 <span class="port">:5015</span>
                 <h3>LLM Oil & Gas Assistant</h3>
-                <p>LLM-powered Q&A assistant for oil & gas documentation using RAG.</p>
-                <div class="tags"><span class="tag">LLM</span><span class="tag">RAG</span><span class="tag">NLP</span></div>
+                <p>RAG-based Q&A with LangChain, FAISS vector store & sentence-transformers.</p>
+                <div class="tech"><span class="tech-tag">LangChain</span><span class="tech-tag">FAISS</span><span class="tech-tag">sentence-transformers</span></div>
+                <div class="tags"><span class="tag">LLM</span><span class="tag">RAG</span></div>
                 <div class="github">github.com/kcabrera83/llm-oil-gas-assistant</div>
             </a>
             <a class="card" href="http://127.0.0.1:5016">
                 <span class="port">:5016</span>
                 <h3>CV Pipeline Inspector</h3>
-                <p>Computer Vision for pipeline defect detection using image analysis.</p>
-                <div class="tags"><span class="tag">Computer Vision</span><span class="tag">Image Processing</span><span class="tag">Defect Detection</span></div>
+                <p>YOLOv8 object detection, OpenCV features & albumentations augmentation.</p>
+                <div class="tech"><span class="tech-tag">YOLOv8</span><span class="tech-tag">OpenCV</span><span class="tech-tag">albumentations</span></div>
+                <div class="tags"><span class="tag">Object Detection</span><span class="tag">Defect Detection</span></div>
                 <div class="github">github.com/kcabrera83/cv-pipeline-inspector</div>
             </a>
             <a class="card" href="http://127.0.0.1:5017">
                 <span class="port">:5017</span>
                 <h3>NLP Well Report Analyzer</h3>
-                <p>NLP for well report analysis & structured information extraction.</p>
-                <div class="tags"><span class="tag">NLP</span><span class="tag">Text Mining</span><span class="tag">Entity Extraction</span></div>
+                <p>Named entity recognition with spaCy, tokenization with NLTK & Word2Vec embeddings.</p>
+                <div class="tech"><span class="tech-tag">spaCy</span><span class="tech-tag">NLTK</span><span class="tech-tag">Gensim</span></div>
+                <div class="tags"><span class="tag">NER</span><span class="tag">Text Mining</span></div>
                 <div class="github">github.com/kcabrera83/nlp-well-report-analyzer</div>
             </a>
             <a class="card" href="http://127.0.0.1:5018">
                 <span class="port">:5018</span>
                 <h3>Deep Anomaly Detector</h3>
-                <p>Deep Learning anomaly detection with autoencoders, LSTM & Isolation Forest.</p>
-                <div class="tags"><span class="tag">Deep Learning</span><span class="tag">Autoencoder</span><span class="tag">LSTM</span></div>
+                <p>Autoencoders with TensorFlow, LSTM with PyTorch & feature extraction with tsfresh.</p>
+                <div class="tech"><span class="tech-tag">TensorFlow</span><span class="tech-tag">PyTorch</span><span class="tech-tag">tsfresh</span></div>
+                <div class="tags"><span class="tag">Autoencoder</span><span class="tag">LSTM</span></div>
                 <div class="github">github.com/kcabrera83/deep-anomaly-detector</div>
             </a>
             <a class="card" href="http://127.0.0.1:5019">
                 <span class="port">:5019</span>
                 <h3>RL Production Optimizer</h3>
-                <p>Reinforcement Learning for production optimization using Q-learning & DQN.</p>
-                <div class="tags"><span class="tag">Reinforcement Learning</span><span class="tag">Q-Learning</span><span class="tag">DQN</span></div>
+                <p>PPO, A2C & DQN agents with Stable Baselines3 in Gymnasium environments.</p>
+                <div class="tech"><span class="tech-tag">Stable Baselines3</span><span class="tech-tag">Gymnasium</span></div>
+                <div class="tags"><span class="tag">PPO</span><span class="tag">A2C</span><span class="tag">DQN</span></div>
                 <div class="github">github.com/kcabrera83/rl-production-optimizer</div>
             </a>
         </div>
