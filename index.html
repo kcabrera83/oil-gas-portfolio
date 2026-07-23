@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oil & Gas ML Systems - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f172a; color: #e2e8f0; min-height: 100vh; }
+        .header { background: linear-gradient(135deg, #1e293b, #334155); padding: 40px 32px; text-align: center; border-bottom: 3px solid #f59e0b; }
+        .header h1 { font-size: 36px; color: #f59e0b; margin-bottom: 8px; }
+        .header p { color: #94a3b8; font-size: 16px; }
+        .header .stats { display: flex; justify-content: center; gap: 40px; margin-top: 20px; }
+        .header .stat { text-align: center; }
+        .header .stat .num { font-size: 32px; font-weight: 700; color: #f59e0b; }
+        .header .stat .label { font-size: 13px; color: #94a3b8; }
+        .container { max-width: 1400px; margin: 0 auto; padding: 32px; }
+        .section-title { font-size: 20px; color: #f59e0b; margin-bottom: 20px; padding-bottom: 8px; border-bottom: 1px solid #334155; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; margin-bottom: 40px; }
+        .card { background: #1e293b; border-radius: 12px; padding: 24px; border: 1px solid #334155; transition: transform 0.2s, border-color 0.2s; cursor: pointer; text-decoration: none; color: inherit; display: block; }
+        .card:hover { transform: translateY(-4px); border-color: #f59e0b; }
+        .card .port { display: inline-block; background: #f59e0b; color: #0f172a; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 700; margin-bottom: 8px; }
+        .card h3 { color: #e2e8f0; font-size: 18px; margin-bottom: 8px; }
+        .card p { color: #94a3b8; font-size: 14px; line-height: 1.5; margin-bottom: 12px; }
+        .card .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+        .card .tag { background: #0f172a; color: #94a3b8; padding: 3px 8px; border-radius: 4px; font-size: 11px; border: 1px solid #475569; }
+        .card .github { color: #60a5fa; font-size: 13px; margin-top: 10px; }
+        .footer { text-align: center; padding: 24px; color: #64748b; font-size: 13px; border-top: 1px solid #1e293b; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Oil & Gas ML Systems</h1>
+        <p>Sistemas de Machine Learning para la industria petrolera</p>
+        <div class="stats">
+            <div class="stat"><div class="num">14</div><div class="label">Proyectos</div></div>
+            <div class="stat"><div class="num">28+</div><div class="label">Modelos ML</div></div>
+            <div class="stat"><div class="num">14</div><div class="label">Dashboards</div></div>
+            <div class="stat"><div class="num">14</div><div class="label">APIs REST</div></div>
+        </div>
+    </div>
+    <div class="container">
+        <h2 class="section-title">Produccion y Pozos</h2>
+        <div class="grid">
+            <a class="card" href="http://127.0.0.1:5001">
+                <span class="port">:5001</span>
+                <h3>Oil & Gas ML</h3>
+                <p>Evaluacion de crudo petrolifero con clasificacion, regresion y prediccion de calidad.</p>
+                <div class="tags"><span class="tag">Classification</span><span class="tag">Regression</span><span class="tag">Quality</span></div>
+                <div class="github">github.com/kcabrera83/oil-gas-ml</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5002">
+                <span class="port">:5002</span>
+                <h3>Oil Well Forecast</h3>
+                <p>Pronostico de produccion de pozos con analisis de declive de Arps y deteccion de anomalias.</p>
+                <div class="tags"><span class="tag">Forecasting</span><span class="tag">Decline Curves</span><span class="tag">Anomaly</span></div>
+                <div class="github">github.com/kcabrera83/oil-well-forecast</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5003">
+                <span class="port">:5003</span>
+                <h3>Equipment Predictive Maintenance</h3>
+                <p>Mantenimiento predictivo de equipos con prediccion de fallas y vida util remanente.</p>
+                <div class="tags"><span class="tag">Failure Prediction</span><span class="tag">RUL</span><span class="tag">Anomaly</span></div>
+                <div class="github">github.com/kcabrera83/equipment-predictive-maintenance</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5004">
+                <span class="port">:5004</span>
+                <h3>Drilling Optimization</h3>
+                <p>Optimizacion de parametros de perforacion: ROP, torque, vibracion y parametros criticos.</p>
+                <div class="tags"><span class="tag">ROP</span><span class="tag">Torque</span><span class="tag">Vibration</span></div>
+                <div class="github">github.com/kcabrera83/drilling-optimization</div>
+            </a>
+        </div>
+
+        <h2 class="section-title">Tuberias y Seguridad</h2>
+        <div class="grid">
+            <a class="card" href="http://127.0.0.1:5005">
+                <span class="port">:5005</span>
+                <h3>Pipeline Leak Detection</h3>
+                <p>Deteccion inteligente de fugas en tuberias usando sensores de presion, flujo y acustica.</p>
+                <div class="tags"><span class="tag">Leak Detection</span><span class="tag">Classification</span><span class="tag">Sensors</span></div>
+                <div class="github">github.com/kcabrera83/pipeline-leak-detection</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5010">
+                <span class="port">:5010</span>
+                <h3>H2S Corrosion Prediction</h3>
+                <p>Prediccion de corrosion por H2S en tuberias y estimacion de vida util.</p>
+                <div class="tags"><span class="tag">Corrosion</span><span class="tag">H2S</span><span class="tag">Life Estimation</span></div>
+                <div class="github">github.com/kcabrera83/h2s-corrosion-prediction</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5009">
+                <span class="port">:5009</span>
+                <h3>Chemical Treatment Optimization</h3>
+                <p>Optimizacion de dosificacion de inhibitores de escala, corrosion y cera.</p>
+                <div class="tags"><span class="tag">Dosage</span><span class="tag">Inhibitors</span><span class="tag">Effectiveness</span></div>
+                <div class="github">github.com/kcabrera83/chemical-treatment-optimization</div>
+            </a>
+        </div>
+
+        <h2 class="section-title">Yacimiento y Produccion</h2>
+        <div class="grid">
+            <a class="card" href="http://127.0.0.1:5006">
+                <span class="port">:5006</span>
+                <h3>Reservoir History Matching</h3>
+                <p>History matching asistido por ML y pronostico de produccion futura.</p>
+                <div class="tags"><span class="tag">History Matching</span><span class="tag">Forecasting</span><span class="tag">Reservoir</span></div>
+                <div class="github">github.com/kcabrera83/reservoir-history-matching</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5007">
+                <span class="port">:5007</span>
+                <h3>Artificial Lift Optimization</h3>
+                <p>Optimizacion de ESP, bombeo mecanico y gas lift con prediccion de fallas.</p>
+                <div class="tags"><span class="tag">ESP</span><span class="tag">Rod Pump</span><span class="tag">Gas Lift</span></div>
+                <div class="github">github.com/kcabrera83/artificial-lift-optimization</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5014">
+                <span class="port">:5014</span>
+                <h3>Production Optimization</h3>
+                <p>Optimizacion de produccion a nivel de campo con asignacion de pozos.</p>
+                <div class="tags"><span class="tag">Field Optimization</span><span class="tag">Allocation</span><span class="tag">Economics</span></div>
+                <div class="github">github.com/kcabrera83/production-optimization</div>
+            </a>
+        </div>
+
+        <h2 class="section-title">Geologia y Exploracion</h2>
+        <div class="grid">
+            <a class="card" href="http://127.0.0.1:5008">
+                <span class="port">:5008</span>
+                <h3>Well Log Classifier</h3>
+                <p>Interpretacion automatica de registros geofisicos: litologia y porosidad.</p>
+                <div class="tags"><span class="tag">Lithology</span><span class="tag">Porosity</span><span class="tag">Well Logs</span></div>
+                <div class="github">github.com/kcabrera83/well-log-classifier</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5012">
+                <span class="port">:5012</span>
+                <h3>Well Test Interpretation</h3>
+                <p>Analisis de pruebas de presion: regimenes de flujo, permeabilidad y factor de piel.</p>
+                <div class="tags"><span class="tag">Pressure Transient</span><span class="tag">Permeability</span><span class="tag">Skin</span></div>
+                <div class="github">github.com/kcabrera83/well-test-interpretation</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5013">
+                <span class="port">:5013</span>
+                <h3>Seismic Interpretation</h3>
+                <p>Interpretacion asistida por ML de datos sismicos: horizontes y facies.</p>
+                <div class="tags"><span class="tag">Horizon</span><span class="tag">Facies</span><span class="tag">Seismic</span></div>
+                <div class="github">github.com/kcabrera83/seismic-interpretation</div>
+            </a>
+            <a class="card" href="http://127.0.0.1:5011">
+                <span class="port">:5011</span>
+                <h3>Flare Gas Recovery</h3>
+                <p>Optimizacion de recuperacion de gas de antorcha y reduccion de emisiones.</p>
+                <div class="tags"><span class="tag">Recovery</span><span class="tag">Emissions</span><span class="tag">Economics</span></div>
+                <div class="github">github.com/kcabrera83/flare-gas-recovery</div>
+            </a>
+        </div>
+    </div>
+    <div class="footer">
+        Elaborado por Ing. Kelvin Cabrera | Oil & Gas ML Systems Portfolio
+    </div>
+</body>
+</html>
